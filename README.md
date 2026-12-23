@@ -1,5 +1,5 @@
 <!-- berkedrms:start -->
-# CoreviaCode Everything
+# Corevia Code Kit
 
 **My reference pack of Claude Code agents, skills, commands and hooks.**
 
