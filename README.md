@@ -1,3 +1,22 @@
+<!-- berkedrms:start -->
+# CoreviaCode Everything
+
+**My reference pack of Claude Code agents, skills, commands and hooks.**
+
+Claude Code için ajan, yetenek ve komut başvuru paketim.
+
+| | |
+|---|---|
+| **Maintained here by** | [Berke Durmuş](https://github.com/Berkedrms), Full Stack Developer |
+| **What I use it for** | Looking up and reusing proven Claude Code setups. |
+| **Built on** | [Everything Claude Code](https://github.com/affaan-m/ECC) by Affaan Mustafa |
+| **License** | MIT, see [LICENSE](LICENSE) |
+
+The original project's documentation follows.
+
+---
+<!-- berkedrms:end -->
+
 **Language:** English | [Português (Brasil)](docs/pt-BR/README.md) | [简体中文](README.zh-CN.md) | [繁體中文](docs/zh-TW/README.md) | [日本語](docs/ja-JP/README.md) | [한국어](docs/ko-KR/README.md) | [Türkçe](docs/tr/README.md)
 
 # Everything Claude Code
