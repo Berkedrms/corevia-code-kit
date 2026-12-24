@@ -164,7 +164,7 @@ function runCatalogValidator(overrides = {}) {
 
   const resolvedOverrides = {
     ROOT: repoRoot,
-    README_PATH: path.join(repoRoot, 'README.md'),
+    README_PATH: path.join(repoRoot, 'UPSTREAM.md'),
     AGENTS_PATH: path.join(repoRoot, 'AGENTS.md'),
     README_ZH_CN_PATH: path.join(repoRoot, 'README.zh-CN.md'),
     DOCS_ZH_CN_README_PATH: path.join(repoRoot, 'docs', 'zh-CN', 'README.md'),
